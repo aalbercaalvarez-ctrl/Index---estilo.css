@@ -1,5 +1,5 @@
-Parte 1
-Sector universal.
+/*Parte 1*/
+/* Sector universal */
 * {
   box-sizing: border-box;
 }
@@ -11,8 +11,7 @@ body {
   background-color: #f8fafc;
 }
 
-Parte 2
-
+/*Parte 2*/
 /* Regla externa para .caixa-avis (se compara con <style> y style="" del HTML) */
 .caixa-avis{
   background-color: #dbeafe;
@@ -35,7 +34,7 @@ Con background-color: #dbeafe !important; el fondo pasaría a ser #dbeafe,
 porque una declaración !important en una hoja de estilos se sobrepone a una
 declaración normal del atributo <style>.*/
 
-Parte 3
+/*Parte 3*/
 
 /* Cabecera: texto centrado, blanco, sobre fondo azul oscuro */
 #capcalera {
@@ -74,7 +73,7 @@ Parte 3
   border-radius: 4px;
 }
 
-Parte 4
+/*Parte 4*/
 
 /* Descendente: enlaces dentro de <nav> sin subrayado, blancos y con padding */
 nav a {
@@ -100,7 +99,7 @@ h2 ~ p {
   font-size: 1.05rem;
 }
 
-Parte 5
+/*Parte 5*/
 
 /* Enlaces que se abren en una pestaña nueva */
 a[target="_blank"] {
@@ -114,7 +113,7 @@ a[href$=".pdf"] {
 }
 
 
-Parte 6
+/*Parte 6*/
 /* Interacción: al pasar el ratón por los enlaces del menú */
 nav a:hover {
   background-color: #334155;
