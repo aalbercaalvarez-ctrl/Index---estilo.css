@@ -13,18 +13,18 @@ body {
 
 Parte 2
 
-/* Regla externa para .caja-abuelos (se compara con <style> y style="" del HTML) */
-.caja-abuelos {
+/* Regla externa para .caixa-avis (se compara con <style> y style="" del HTML) */
+.caixa-avis{
   background-color: #dbeafe;
   margin-bottom: 20px;
   padding: 15px;
 }
 
 /*Preguntas de reflexión:
-¿Qué color de fondo muestra el navegador para .caja-abuelos y por qué?
+¿Qué color de fondo muestra el navegador para .caixa-avis y por qué?
 
 Muestra el color definido en el atributo style="" del elemento porque
-entre <style> y el archivo externo, con igual especificidad (.caja-abuelos),
+entre <style> y el archivo externo, con igual especificidad (.caixa-avis),
 gana el que aparece después en el código (el orden de <link> y <style>).
 El #dbeafe de este archivo solo se vería si no hubiera estilo en línea
 ni otra regla posterior que lo sustituyera.
@@ -38,7 +38,7 @@ declaración normal del atributo <style>.*/
 Parte 3
 
 /* Cabecera: texto centrado, blanco, sobre fondo azul oscuro */
-#cabecera {
+#capcalera {
   text-align: center;
   color: #ffffff;
   background-color: #0f172a;
@@ -52,14 +52,14 @@ Parte 3
 }
 
 /* Contenedor principal: 85% de ancho, máximo 900px y centrado horizontalmente */
-#contenido {
+#contingut {
   width: 85%;
   max-width: 900px;
   margin: 20px auto;
 }
 
 /* Tarjetas: fondo blanco, borde sólido, padding y separación inferior */
-.ficha {
+.fitxa {
   background-color: #ffffff;
   border: 2px solid #cbd5e1;
   padding: 20px;
@@ -84,7 +84,7 @@ nav a {
 }
 
 /* Hijo directo: solo la <section> que cuelga directamente de #contenido */
-#contenido > section {
+#contingut > section {
   background-color: #ffffff;
   padding: 25px;
 }
@@ -122,13 +122,13 @@ nav a:hover {
 }
 
 /* Estructural: la última tarjeta sin margen inferior y con borde izquierdo grueso */
-.ficha:last-child {
+.fitxa:last-child {
   margin-bottom: 0;
   border-left: 6px solid #0284c7;
 }
 
 /* Pseudo-elemento: flecha antes de los títulos de las fichas */
-.ficha h3::before {
+.fitxa h3::before {
   content: "▸ ";
   color: #0284c7;
 }
